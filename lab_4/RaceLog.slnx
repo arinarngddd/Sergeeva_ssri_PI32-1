@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RaceLog/RaceLog.csproj" />
+  <Project Path="RaceData/RaceData.csproj" />
+  <Project Path="Checks/Checks.csproj" />
+  <Project Path="DelayDemo/DelayDemo.csproj" />
+</Solution>
