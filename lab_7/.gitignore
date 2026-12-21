@@ -1,0 +1,14 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+UserSettings/
+.vs/
+Builds/
+[Bb]uild/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+*.user
+.DS_Store
