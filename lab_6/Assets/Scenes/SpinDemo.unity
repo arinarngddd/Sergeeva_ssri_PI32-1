@@ -67,7 +67,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d9f1aa8753c5d0cb31f4d41c285f37a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  degreesPerSecond: 30
+  degreesPerSecond: 60
 --- !u!1 &120
 GameObject:
   m_ObjectHideFlags: 0
