@@ -31,3 +31,4 @@ Unity 6.3 LTS (6000.3.28f1), Input System 1.20.1. Проект TrainingTrack.
 Параметры основной сцены: Ground (0, -0.25, 0), размер (10, 0.5, 40); Count 8, Side Offset 2, First Z -14, Spacing 4; Radius 28, Height 18, Degrees Per Second 45. Первая позиция (-2, 0.75, -14), последняя (2, 0.75, 14).
 
 В репозиторий входят Assets (включая .meta), Packages, ProjectSettings. Временные папки Unity исключены.
+

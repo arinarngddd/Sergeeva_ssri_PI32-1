@@ -39,3 +39,4 @@ dotnet run --project Checks/Checks.csproj
 Хранилища независимы: WinForms — LocalApplicationData/PilotNotes.WinForms/notes.json; MAUI — AppDataDirectory/notes.json; Avalonia — LocalApplicationData/PilotNotes.Avalonia/notes.json. Автоматического сохранения и синхронизации нет.
 
 **Статус проверки:** в среде подготовки отсутствует .NET SDK, Windows и Android; сборка, запуск и снимки реальных экранов не подтверждены. Консольные проверки подготовлены для запуска в Visual Studio. Не заменяйте действительный запуск снимками-макетами.
+
